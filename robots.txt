@@ -1,0 +1,3 @@
+User-agent: *
+Disallow:
+Sitemap: https://zsbb-five.vercel.app/sitemap.xml
